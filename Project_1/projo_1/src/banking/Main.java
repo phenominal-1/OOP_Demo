@@ -3,7 +3,7 @@ package banking;
 public class Main {
     public static void main(String[] args) {
         BankAccount account1 = new BankAccount("ACC-1001", "Amina Kamau", "Savings", 15000.00);
-        BankAccount account2 = new BankAccount(); // Uses default constructor
+        BankAccount account2 = new BankAccount(); 
 
         account2.setAccountHolder("Henry Olunga");
         account2.setAccountType("Current");

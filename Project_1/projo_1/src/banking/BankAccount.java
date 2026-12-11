@@ -1,10 +1,10 @@
 package banking;
 
 public class BankAccount {
-    // Private encapsulated attributes
+
     private String accountNumber;
     private String accountHolder;
-    private String accountType; // "Savings" or "Current"
+    private String accountType; 
     private double balance;
 
 
